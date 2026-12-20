@@ -1,0 +1,9 @@
+{
+  "name": "itransition-task3",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node local.js",
+    "test": "node --test"
+  }
+}
